@@ -1,0 +1,34 @@
+
+7-Zip (z) 26.02 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-06-25
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:231588, ASM
+
+Scanning the drive for archives:
+1 file, 321600 bytes (315 KiB)
+
+Listing archive: /mnt/da0s1/tmp/zip_gh/2012_father_computer.7z.001
+
+--
+Path = /mnt/da0s1/tmp/zip_gh/2012_father_computer.7z.001
+Type = Split
+Physical Size = 321600
+Volumes = 1
+Total Physical Size = 321600
+----
+Path = 2012_father_computer.7z
+Size = 321600
+--
+Path = 2012_father_computer.7z
+Type = 7z
+Physical Size = 321600
+Headers Size = 248
+Method = LZMA2:20
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-07-15 08:50:37 D....            0            0  2012_father_computer
+2025-07-22 03:10:57 ....A       691254       321352  2012_father_computer/2012-12-06-0.bmp
+2025-07-23 08:11:29 ....A       157569               2012_father_computer/购买即车单据20121205.jpg
+------------------- ----- ------------ ------------  ------------------------
+2026-07-15 08:50:37             848823       321352  2 files, 1 folders
